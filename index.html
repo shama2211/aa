@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOPIX PARFUM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>SHOPIX <span>PARFUM</span></h1>
+  <p>Мир роскошных ароматов</p>
+  <div class="cart">🛒 Корзина: <span id="cart-count">0</span></div>
+</header>
+
+<section class="hero">
+  <h2>Найди свой идеальный аромат</h2>
+  <p>Открой для себя коллекцию лучших мировых парфюмов</p>
+  <a href="#products">Смотреть ароматы</a>
+</section>
+
+<section class="filters">
+  <input type="text" id="search" placeholder="Поиск духов...">
+
+  <select id="category">
+    <option value="Все">Все ароматы</option>
+    <option value="Мужские">Мужские</option>
+    <option value="Женские">Женские</option>
+    <option value="Унисекс">Унисекс</option>
+  </select>
+
+  <select id="sort">
+    <option value="default">Сортировка</option>
+    <option value="low">Сначала дешевле</option>
+    <option value="high">Сначала дороже</option>
+  </select>
+</section>
+
+<main>
+  <h2 id="products">Наша коллекция</h2>
+  <div class="products" id="products-list"></div>
+</main>
+
+<footer>
+  <h2>SHOPIX PARFUM</h2>
+  <p>Красота начинается с аромата.</p>
+  <p>© 2026 SHOPIX PARFUM</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
